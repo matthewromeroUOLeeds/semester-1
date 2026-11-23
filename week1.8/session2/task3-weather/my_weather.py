@@ -20,6 +20,8 @@ url = base + city + "," + country + "?key=" + api_key + "&" + elements
 response = httpx.get(url)
 
 # status code (should be checked)
+if response.status_code != 200:
+    raise Exception(f"{response.status_code}")
 print(response.status_code)
 
 # json data
@@ -37,11 +39,18 @@ print(temp_data)
 
 df = pd.DataFrame(temp_data)
 
+print(df["tempmax"])
+
+
 # using matplotlib plot the 3 data sets: (tempmin,temp,tempmax) as line graphs
 
 df.plot()
 
+plt.xlabel("Day")
+plt.ylabel("Temperature")
 plt.show()
+
+
 
 # annotate the graph with axis labels
 
