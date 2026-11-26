@@ -3,18 +3,17 @@ import httpx
 
 base_url = "https://dummyjson.com/"
 
-content = "products/search?q=apple"
+content = "recipe/meal-type/snack"
 
 url = base_url + content  # API request
 
 response = httpx.get(url)   # API call
-
-print(response.status_code)   # HTTP response
+  # HTTP response
 
 content = response.json()   # JSON data
 
-
+print(content)
 
 # print([recipe["difficulty"] for recipe in content["recipes"]])
 
-print(content)
+

@@ -43,6 +43,8 @@ Start wherever suits you, and come back to finish off anything you missed in you
        SELECT name, price FROM menu_items WHERE is_vegetarian = 1 LIMIT 5;
    
    Explain what's wrong with each, then write a correct version.
+   1st is a syntax error. The WHERE clause should be before order by.
+   2nd is giving a logic error because it is not ordered by price.
 
 13. **A customer:** "What's the cheapest thing I can get on Leeds Eats?" Write the query. Then run it again with LIMIT 5 instead of LIMIT 1. What do you notice, and how should Leeds Eats answer this customer fairly?
 
