@@ -26,7 +26,7 @@ where restaurants.cuisine = 'Italian' order by orders.order_time desc;
 -- How many orders has each driver delivered? Show the driver's name, busiest first.\
 select drivers.name, count(*) 
 from drivers join orders 
-on drivers.driver_id = orders.driver_id
+on drivers.driver_id = orders.driver_id 
 group by drivers.driver_id;
 
 
